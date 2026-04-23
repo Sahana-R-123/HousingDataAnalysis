@@ -1,0 +1,524 @@
+Timestamp,Name,Age(Number),Which district do you currently live in?,Are you staying in your native place?,"If not, what is the reason for staying away from your native place? ( If yes , type NA)","Do you live in a rented, owned, or leased house?",How did you purchase your house  (if rented choose NA),How many bedrooms does your house have?,Type of housing:,Was your house furnished or non-furnished at the time it was bought or rented,Do you have parking space?,Approximate price of house (monthly rent or Total Amount)  in Rupees,Which of these are nearby your house?,How satisfied are you with your current house?  (1 - very unsatisfied to 5 - very satisfied ),"What improvements would you like to see in your living area?  (If no change, type NA)"
+8/5/2025 18:28:52,Menaka,19,Virudhunagar,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,4500.0,"School, Hospital, Railway Station",4,NA
+8/19/2025 20:36:56,G raja,53,Virudhunagar,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,4500000.0,School,5,NA
+8/19/2025 20:39:24,M Pandi Durai,33,Virudhunagar,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,3000.0,School,4,Yes
+8/19/2025 20:46:18,SHRI SABARISASTHA R,21,Virudhunagar,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,Yes,50000.0,School,5,NA
+8/20/2025 21:00:14,Gayathri C,17,Virudhunagar,Yes,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market",4,NA
+9/15/2025 6:15:02,Jayashree ,18,Virudhunagar,Yes,NA,Owned,NA,3 BHK,Independent House,Unfurnished,No,2491609.6909786644,"School, Hospital, Grocery/Market, Railway Station",4,NA
+8/4/2025 21:35:43,Sharini,19,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,1500000.0,"School, Hospital, Grocery/Market",5,NA
+8/6/2025 19:50:29,Baluprakash ,20,Viluppuram,Yes,For college studies,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,No,1200000.0,"School, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 20:01:25,Ajith Kumar M,19,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,1500000.0,College,5,NA
+8/6/2025 20:02:22,SARANYA.R,18,Viluppuram,No,Yes,Owned,Single Payment,1 BHK,Independent House,Semi - Furnished,No,500000.0,"School, College, Workplace, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",3,NA
+8/6/2025 20:47:38,Dinesh,20,Viluppuram,Yes,Panaguppam,Owned,Single Payment,1 BHK,Independent House,Fully Furnished,Yes,10000.0,School,1,Valavunur
+8/6/2025 20:49:04,Raji,22,Viluppuram,Yes,Panaguppam,Owned,Housing Loan,1 BHK,Flat,Fully Furnished,Yes,10000.0,School,1,Valavunur
+8/6/2025 21:00:31,Sanjai.s,17,Viluppuram,Yes,NA,Owned,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,500000.0,"Public Amenities (parks, gyms, etc.)",2,NA
+8/6/2025 21:03:23,Saigiridharan ,24,Viluppuram,Yes,Pananguppam ,Owned,Single Payment,3 BHK,Independent House,Fully Furnished,Yes,1000.0,School,1,Panaguppam
+8/6/2025 21:54:33,Arulprabha ,22,Viluppuram,Yes,NA,Owned,Single Payment,2 BHK,Flat,Fully Furnished,Yes,2491609.6909786644,School,5,NA
+8/6/2025 22:11:56,Adhiyaman ,19,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,No,2073333.3333333333,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 22:23:05,Malar,19,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,Yes,5000.0,School,2,"Hospital 
+"
+8/6/2025 22:24:05,Sakthimurugan V ,20,Viluppuram,Yes,NA,Owned,NA,2 BHK,Independent House,Semi - Furnished,Yes,500000.0,College,5,NA
+8/6/2025 22:30:31,SIVARAM.S,20,Viluppuram,No,My studies ,Rented,NA,2 BHK,Independent House,Unfurnished,No,20000.0,"College, Hospital, Grocery/Market, Airport",4,Drainage pipe 
+8/6/2025 23:40:47,Niranjan.S,18,Viluppuram,Yes,Villupuram ,Leased,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,Yes,40000.0,College,2,"Living area 
+"
+8/7/2025 9:54:23,R.Hemanth ,22,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,800000.0,School,5,NA
+8/7/2025 21:27:39,Sanchana ,19,Viluppuram,No,College purpose ,Rented,NA,1 BHK,Independent House,Semi - Furnished,Yes,7000.0,Hospital,3,Metro
+8/8/2025 15:34:55,Chaitanya,20,Viluppuram,No,Studying purpose,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,2073333.3333333333,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/8/2025 18:58:53,E. Tharini,16,Viluppuram,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,5000000.0,School,5,NA
+8/12/2025 12:49:36,Bakkiyaarumugam2002@gmail.com ,23,Viluppuram,Yes,NA,Owned,Single Payment,1 BHK,Independent House,Fully Furnished,No,10000.0,School,2,Many improve 
+8/12/2025 12:57:31,M.Girija,20,Viluppuram,Yes,I am studying to nearby native,Owned,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,Yes,252500.0,"School, College",5,Natural place
+8/12/2025 12:59:38,M.Girija,20,Viluppuram,Yes,Because i am studing in nearby native,Owned,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,Yes,252500.0,"School, College",5,Natural place
+8/12/2025 13:15:56,Sasikumar D,20,Viluppuram,Yes,Trying job ,Owned,Government/Company-provided housing,2 BHK,Independent House,Fully Furnished,Yes,20000.0,Airport,2,NA
+8/12/2025 13:32:22,Thulasi,21,Viluppuram,Yes,Yes,Rented,Single Payment,2 BHK,Flat,Fully Furnished,Yes,10000.0,Workplace,4,NA
+8/12/2025 16:05:04,Krishnakumari ,21,Viluppuram,Yes,It's my native ,Owned,NA,3 BHK,Independent House,Fully Furnished,Yes,2000.0,"School, Hospital, Grocery/Market",5,NA
+8/12/2025 16:24:20,Haripriya k,20,Viluppuram,No,NA,Rented,NA,3 BHK,Flat,Semi - Furnished,No,7000.0,School,1,NA
+8/12/2025 16:25:42,Haripriya K ,20,Viluppuram,No,NA,Rented,NA,3 BHK,Independent House,Semi - Furnished,No,7000.0,School,2,NA
+8/12/2025 16:31:03,S. Kaviya,20,Viluppuram,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,1500000.0,"School, Hospital, Grocery/Market",5,NA
+8/12/2025 16:37:12,S.Arthi,20,Viluppuram,Yes,NA,Leased,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,2491609.6909786644,College,5,NA
+8/12/2025 17:09:05,M.Premalatha,19,Viluppuram,Yes,My family staying,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,50000.0,School,2,Painting and putty works 
+8/12/2025 19:03:04,Kadhiravan K,19,Viluppuram,Yes,Yes,Owned,Single Payment,1 BHK,Flat,Fully Furnished,Yes,1000000.0,"School, Hospital, Railway Station",5,NA
+8/12/2025 19:53:26,Haritha.k,20,Viluppuram,Yes,Yes Tamil Nadu ,Owned,Single Payment,2 BHK,Independent House,Semi - Furnished,No,5000000.0,School,5,NA
+8/12/2025 21:08:16,Thrisha,20,Viluppuram,No,For study,Rented,NA,2 BHK,Independent House,Unfurnished,No,8000.0,Workplace,3,NA
+9/25/2025 11:16:19,Balaji T,20,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,1000000.0,"School, College, Hospital, Grocery/Market",5,NA
+8/2/2025 22:03:46,Devibala R,19,Villupuram,Yes,NA,Owned,NA,2 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"College, Hospital, Public Amenities (parks, gyms, etc.)",5,To improve the transportation 
+8/3/2025 9:30:43,Porkodi P,19,Villupuram,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,2491609.6909786644,"School, Hospital, Grocery/Market, Railway Station",5,Nearby college
+8/6/2025 21:21:33,Lithish S,20,Vellore,No,College,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,700000.0,"School, Hospital, Grocery/Market, Railway Station",5,Online deliveries throughout night 
+8/6/2025 22:55:26,Adiyaman,18,Vellore,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+9/14/2025 22:27:20,Divya.D,17,Vellore,No,Studying ,Owned,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,Yes,1000000.0,Grocery/Market,5,NA
+9/14/2025 22:29:32,Divya.D,17,Vellore,No,Studying ,Owned,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,Yes,1000000.0,Grocery/Market,5,NA
+8/4/2025 20:19:18,Shanmuga priya ,21,Tiruvarur,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Semi - Furnished,Yes,1000000.0,Grocery/Market,5,NA
+8/5/2025 6:33:22,Preethi ,20,Tiruvarur,Yes,NA,Owned,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, Grocery/Market",2,NA
+8/5/2025 8:52:43,Dharshini. N,25,Tiruvarur,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Unfurnished,Yes,1500000.0,School,5,NA
+8/6/2025 20:31:12,Ishwarya S,19,Tiruvarur,Yes,NA,Owned,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,2000000.0,School,5,NA
+8/6/2025 21:06:53,A.shabnam,19,Tiruvarur,Yes,NA,Owned,Housing Loan,3 BHK,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 21:48:42,Logeswari P,21,Tiruvannamalai,Yes,NA,Rented,NA,1 BHK,Flat,Unfurnished,Yes,3500.0,"School, College, Hospital, Grocery/Market",3,"Roads , lights"
+8/4/2025 22:36:12,Ragupathy ,48,Tiruvannamalai,No,Working place ,Rented,NA,1 BHK,House owner ground floor ,Semi - Furnished,No,6000.0,Railway Station,3,NA
+8/5/2025 18:15:26,Madhumitha J,19,Tiruvannamalai,Yes,NA,Owned,NA,2 BHK,Independent House,Semi - Furnished,No,6000000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 19:55:15,Gokulramana ,21,Tiruvannamalai,No,Personal reasons ,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,6000000.0,"School, Hospital, Grocery/Market",5,Security
+8/5/2025 20:47:03,Harshidha V,21,Tiruvannamalai,No,For studying,Owned,Housing Loan,1 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,"As my house is located between two shops on a busy main road, I usually don't like the commotion. However, I do like the easy access to amenities in the area, so its a slight trade-off"
+8/6/2025 22:33:08,Shalini. P,18,Tiruvannamalai,No,For work,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, Hospital, Grocery/Market",5,NA
+8/8/2025 10:55:33,Prethika T,20,Tiruvannamalai,No,Studying,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,3000000.0,"Public Amenities (parks, gyms, etc.)",4,NA
+8/19/2025 20:45:39,Sentamizh Selvan ,31,Tiruvannamalai,No,Because money ,Rented,Single Payment,1 BHK,Flat,Semi - Furnished,Yes,15000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Cleanness 
+8/19/2025 20:57:37,Sandhiya S ,18,Tiruvannamalai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,Yes,700000.0,"School, Hospital, Grocery/Market",1,"Noise-free area
+
+Clean surroundings
+
+Better ventilation
+
+More greenery
+
+Proper water facility
+
+Good Wi-Fi connection"
+8/19/2025 21:57:29,SHALINI SREE V J,22,Tiruvannamalai,Yes,NA,Owned,NA,2 BHK,Independent House,Unfurnished,Yes,4500000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+9/14/2025 22:34:09,Nivitha shree NB,17,Tiruvannamalai,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,6500000.0,"School, College, Hospital, Grocery/Market",5,Want more trees
+8/2/2025 21:58:54,Bathmasree R,19,Tiruvallur ,No,School and work,Rented,NA,1 BHK,Flat,Unfurnished,Yes,10000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Mall and a 4K dolby Atmos theatre
+8/4/2025 21:33:05,NIVEDHITHA KS ,19,Tiruvallur,No,Studies and work ,Rented,NA,2 BHK,Independent House,Unfurnished,No,5000.0,College,5,NA
+8/4/2025 22:47:59,Krishnaveni  s,45,Tiruvallur,No,"No, because husband job",Rented,NA,1 BHK,House owner with tenant,Fully Furnished,Yes,6000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 18:29:30,Hemachandran K,20,Tiruvallur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,5000000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 15:24:51,Prakash  ,45,Tiruvallur,No,NA,Rented,NA,1 BHK,Flat,Semi - Furnished,No,6550.0,School,3,NA
+8/6/2025 20:58:46,Kotteeswari ,23,Tiruvallur,Yes,Yes,Owned,Single Payment,1 BHK,Independent House,Fully Furnished,No,4000000.0,Grocery/Market,5,NA
+8/6/2025 21:03:30,Ashvan P ,19,Tiruvallur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,5000.0,School,4,NA
+8/6/2025 21:10:05,Sivashankar G,31,Tiruvallur,No,Work oriented,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,8000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Proper drainage system
+8/6/2025 21:28:34,T. S. Janani,20,Tiruvallur,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,50000.0,School,1,NA
+8/6/2025 23:10:42,Monisha K S,21,Tiruvallur,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, Hospital, Grocery/Market",5,Need train facility.
+8/7/2025 5:28:22,Vijayalakshmi Deepak,31,Tiruvallur,No,Parents worked here,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,7000000.0,"School, Railway Station, Public Amenities (parks, gyms, etc.)",4,Proper roads
+8/7/2025 20:10:27,Sadanaa,20,Tiruvallur,No,Dad's business,Owned,Single Payment,3 BHK,Flat,Unfurnished,Yes,8000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Improving waste water management and waste water recycling efficiently 
+8/8/2025 10:11:32,Kiruthiga K C,19,Tiruvallur,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,12000000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,ROAD FACILITY
+8/5/2025 5:32:57,Ramya,19,Tiruppur,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,2000000.0,School,5,NA
+8/7/2025 20:22:29,Gayathri S ,23,Tiruppur,No,For work ,Rented,Inherited from parents or relatives,1 BHK,Normal house,Semi - Furnished,Yes,8000.0,School,4,NA
+8/6/2025 19:36:26,Sri Aishwariya M ,19,Tirupathur,No,Education ,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,5000000.0,"School, Hospital, Grocery/Market, Railway Station",3,NA
+8/6/2025 19:54:08,S mylashree ,19,Tirupathur,Yes,NA,Owned,Housing Loan,3 BHK,Independent House,Fully Furnished,No,7500000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,With good hair
+8/6/2025 19:59:38,Yashini S,19,Tirupathur,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Fully Furnished,Yes,5000000.0,School,5,NA
+8/6/2025 20:30:04,Dhivyalakshmi V ,19,Tirupathur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,60000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station",5,NA
+8/6/2025 21:09:18,Praveen S,19,Tirupathur,Yes,NA,Owned,Single Payment,1 BHK,Independent House,Unfurnished,No,1000000.0,Grocery/Market,2,NA
+8/6/2025 21:09:48,DHARANYA DHARSHINI . R,19,Tirupathur,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Fully Furnished,Yes,5000000.0,School,5,NA
+8/6/2025 21:23:12,S. Priyadharshini,19,Tirupathur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,480000.0,"School, Hospital, Grocery/Market, Railway Station",5,NA
+8/6/2025 21:51:41,DEEPIKA D ,19,Tirupathur,No,for studies,Rented,NA,1 BHK,Flat,Semi - Furnished,No,5500.0,College,4,NA
+8/4/2025 21:20:39,Sivani K U,20,Tirunelveli,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 22:06:18,Sakthishri,20,Tirunelveli,Yes,NA,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,10000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 0:53:46,Persis Sharon J,21,Tirunelveli,Yes,NA,Owned,Housing Loan,1 BHK,Independent House,Unfurnished,Yes,500000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,"I would like to see well-maintained roads, surveillance cameras on every street for safety, speed breakers to stop reckless driving by some spoilt brats, and strict action to prevent the misuse of nearby land for sewage collection—since it should be placed outside residential areas to avoid contamination of groundwater, pollution of air, and harm to the overall health and environment of the living area."
+8/6/2025 20:07:27,AL AMEERA SHIEFA ,20,Tirunelveli,No,Studies ,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,2500000.0,"School, Railway Station",5,"There is one wine shop and we (area people)won't want it now as well as future. And it's currently developing area but no road facilities and drinking water. We buy drinking water by money on weekly basis .
+"
+8/6/2025 20:30:13,VARSHINI SELVA GOPIKA S ,22,Tirunelveli,Yes,Currently hosteller,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,3500000.0,College,4,Provision of additional public transport 
+8/6/2025 20:56:21,RAJA RAJESWARI N ,22,Tirunelveli,Yes,NA,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,10000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/7/2025 20:55:20,Somu S,19,Tirunelveli,No,Because of college,Rented,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,10000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 10:37:57,Baby Selva Gomathi S ,22,Tirunelveli,Yes,NA,Rented,NA,1 BHK,Independent House,Semi - Furnished,No,5000.0,Hospital,3,NA
+8/4/2025 21:45:40,Soumya ,21,Tiruchirappalli (Trichy),Yes,NA,Owned,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 7:15:28,Sanjayraja E ,19,Tiruchirappalli (Trichy),Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,No,800000.0,School,5,NA
+8/5/2025 16:55:28,Mahalakshmi,21,Tiruchirappalli (Trichy),Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Flat,Unfurnished,Yes,30000.0,School,5,NA
+8/6/2025 20:02:41,Vijay Sarvesh V ,18,Tiruchirappalli (Trichy),Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,No,800000.0,"School, Hospital, Grocery/Market",3,Improve road facilities 
+9/25/2025 10:16:07,KAMALINI V,23,Tiruchirappalli (Trichy),Yes,NA,Owned,Single Payment,1 BHK,Independent House,Unfurnished,No,7500000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,Proper waste management facilities 
+9/25/2025 11:01:53,P.Amish Godson ,19,Tiruchirappalli (Trichy),No,Because my parents are working on that place ,Rented,NA,1 BHK,Independent house with ground floor house owner ,Unfurnished,Yes,4500.0,"School, Grocery/Market",3,Can give a bigger space for the rent.The house is overpriced because of it is in main area.
+8/4/2025 20:41:43,Sakthi Devi S,19,Thoothukudi (Tuticorin),Yes,NA,Rented,NA,1 BHK,Quarters,Fully Furnished,Yes,3000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 23:06:56,rianna,19,Thoothukudi (Tuticorin),Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,No,2491609.6909786644,School,4,NA
+8/5/2025 11:57:46,Jenny Alice N ,19,Thoothukudi (Tuticorin),No,College ,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,2491609.6909786644,Railway Station,5,NA
+8/19/2025 20:39:29,Sundarraj k,29,Thoothukudi (Tuticorin),Yes,NA,Rented,NA,2 BHK,Flat,Semi - Furnished,No,5000.0,School,5,NA
+8/7/2025 19:21:11,Shree Nidhi,20,Theni,No,For my UG college studies,Rented,Inherited from parents or relatives,1 BHK,Hostel,Semi - Furnished,Yes,30000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 18:27:44,V.KIRUBASRI ,18,Thanjavur,Yes,NA,Owned,NA,2 BHK,Independent House,Fully Furnished,Yes,1001750.0,School,5,NA
+8/4/2025 18:29:58,V.SUGANTHI ,21,Thanjavur,No,NA,Owned,NA,2 BHK,Independent House,Fully Furnished,Yes,2000000.0,"School, Hospital, Grocery/Market",5,NA
+8/4/2025 18:49:23,Bhavana ,19,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,Yes,5000000.0,School,4,NA
+8/4/2025 19:31:59,Varsha Ganesan,19,Thanjavur,Yes,NA,Owned,NA,2 BHK,Independent House,Semi - Furnished,Yes,127000.0,"School, Hospital, Grocery/Market",5,NA
+8/4/2025 20:19:06,Yogaamathi,40,Thanjavur,Yes,NA,Government Quarters,Single Payment,1 BHK,Independent House,Fully Furnished,No,10000.0,School,5,Need frequent bus facility...
+8/4/2025 21:26:16,Ezhiljeevana S,19,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,450000.0,Grocery/Market,5,Schools and Colleges 
+8/4/2025 23:09:04,Krishna Shivani R,20,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,No,7000000.0,School,5,NA
+8/5/2025 21:20:51,Viswanathan R,62,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,127000.0,School,5,NA
+8/6/2025 20:36:18,PIRAGADEESH KUMAR.S,19,Thanjavur,No,Studies ,Rented,NA,2 BHK,Rental house,Unfurnished,No,15000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station",1,NA
+8/6/2025 22:37:13,Shakthi Prarthana V,25,Thanjavur,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,Yes,4000000.0,"School, Grocery/Market",5,NA
+8/7/2025 20:16:49,Kavirethna P ,22,Thanjavur,No,Coaching is not good ,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,250000.0,Grocery/Market,4,NA
+8/8/2025 10:42:17,Ashok sankar.A,25,Thanjavur,Yes,Money problem ,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,3500.0,School,3,"Yes
+"
+8/8/2025 10:52:10,Ashok sankar.aathilingam,25,Thanjavur,Yes,Money problem ,Owned,Single Payment,2 BHK,Independent House,Semi - Furnished,Yes,4000.0,School,1,Village 
+8/16/2025 12:10:17,Kayal,16,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,200000.0,Grocery/Market,5,I would be better I there is a themepark.
+9/14/2025 22:46:29,Vishnu Varthan K ,17,Thanjavur,No,"I have taken admission in a college in another district, so I am staying in a hostel. This is the reason why I am not in my district.",Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,1500000.0,"School, Grocery/Market",4,Hospital and park 
+8/4/2025 22:10:02,HARIBHRASATH C V,20,Tenkasi,No,For Higher studies,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,1000000.0,Grocery/Market,4,Improved greenery and people with satisfied mindset
+8/6/2025 11:04:31,Vinitha A,19,Sivaganga,Yes,NA,Owned,NA,2 BHK,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, College",5,NA
+8/6/2025 21:18:42,ANISHA T,22,Sivaganga,No,"It is a village there the facilities are not upto the mark hence we are living in the town as be it education, transportation of amenities everything is easily available.",Owned,Single Payment,1 BHK,Independent House,Fully Furnished,Yes,1200000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 18:21:26,SHRUTI ,19,Salem,No,Studies ,Owned,Housing Loan,3 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 21:44:31,Kevin Niranjan G,20,Salem,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,Yes,5000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/6/2025 19:43:19,vijayan ,19,Salem,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,4000000.0,Workplace,4,NA
+8/16/2025 20:16:51,Nikitha.V ,19,Salem,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,Grocery/Market,4,NA
+9/14/2025 22:32:02,POOVARASAN.K,18,Salem,No,Because getting work in another district ,Leased,NA,2 BHK,Flat,Fully Furnished,Yes,2491609.6909786644,Grocery/Market,5,Need to improve road
+8/4/2025 21:47:03,Kesavarthini Jagadeesan,20,Ranipet,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Unfurnished,No,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,I'd like to see more upscale retail brands and premium dining options to enhance the area's convenience and appeal
+8/6/2025 20:12:23,Gayathry Jaiganesh ,21,Ranipet,No,Kumbakonam ,Rented,Housing Loan,3 BHK,Flat,Semi - Furnished,Yes,2491609.6909786644,"Grocery/Market, Public Amenities (parks, gyms, etc.)",3,More Individual houses
+8/6/2025 21:03:02,Abinaya ,23,Ranipet,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,No,3000000.0,School,5,NA
+8/6/2025 21:03:27,Soniya S,20,Ranipet,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,700000.0,"Hospital, Grocery/Market",5,Roads
+8/6/2025 21:12:59,Mageshkumar T ,20,Ranipet,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,No,1500000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+9/15/2025 5:23:05,Harshan Vishal,17,Ranipet,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,No,2500000.0,"School, Hospital, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 21:50:36,Fatheha zaitoon ,19,Pudukkottai,Yes,Studying in college,Rented,NA,2 BHK,Independent House,Unfurnished,No,7000.0,School,2,I need network improvement 
+9/14/2025 23:05:06,Dharaa Shree A ,20,Pudukkottai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, College, Hospital, Grocery/Market",5,NA
+8/12/2025 20:05:35,Gowri S,19,Perambalur,No,For studies,Government Quarters,NA,1 BHK,Independent House,Unfurnished,No,2491609.6909786644,School,1,NA
+8/12/2025 20:06:53,Gowri S,19,Perambalur,No,For studies,Government Quarters,NA,1 BHK,Independent House,Unfurnished,No,2491609.6909786644,School,1,NA
+9/14/2025 22:30:22,sivabala v,17,Perambalur,No,for studies,Rented,Housing Loan,3 BHK,Flat,Semi - Furnished,Yes,9000000.0,College,5,trees
+8/6/2025 20:07:58,Adshaya Shree D L ,22,Other,No,NA,Owned,Housing Loan,4 BHK or more,Independent House,Semi - Furnished,Yes,10000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 20:24:07,Aarthi,20,Other,No,College,Rented,NA,2 BHK,Flat,Fully Furnished,Yes,2491609.6909786644,Workplace,3,NA
+8/6/2025 20:57:50,Mohan Raj G,20,Other,No,I moved to Bangalore to pursue B.Tech.,Rented,NA,1 BHK,Independent House,Unfurnished,Yes,7000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 21:25:52,Manideepa,19,Other,No,For my studies ,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,15000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 21:31:05,Vikash,27,Other,No,NA,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,17000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Cleanliness
+8/7/2025 8:03:00,Raj Yogeshwaran S,22,Other,No,College ,Rented,Single Payment,2 BHK,Flat,Semi - Furnished,Yes,20000.0,College,2,NA
+8/7/2025 10:04:07,Preetham,20,Other,No,Education ,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,50000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/11/2025 23:26:27,Arvind,18,Other,No,College Education ,Rented,NA,3 BHK,Flat,Fully Furnished,Yes,35000.0,"College, Workplace, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/19/2025 21:42:31,Annapoorni K ,45,Other,No,For work,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,50000.0,"School, Grocery/Market",4,Big play area for kids
+8/19/2025 21:44:51,Karthik K ,48,Other,No,For work purpose,Rented,Housing Loan,2 BHK,Flat,Unfurnished,Yes,25000.0,"School, Grocery/Market",3,Unity in association members
+8/19/2025 21:47:25, Karthik Kannappan,48,Other,No,Work purpose,Rented,NA,2 BHK,Independent House,Unfurnished,No,21000.0,"Hospital, Public Amenities (parks, gyms, etc.)",3,NA
+8/20/2025 9:06:37,G.Krishnamurthy ,82,Other,No,For health reasons staying wlth my daughter,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,25000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,For commuting  metro rail
+8/20/2025 9:12:17,Padmasini,79,Other,No,NA,Owned,Inherited from parents or relatives,3 BHK,Flat,Semi - Furnished,Yes,20000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",2,NA
+8/21/2025 10:35:58,Lakshmi Krishnamurthy,53,Other,No,Job ,Owned,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,60000000.0,"School, Grocery/Market",5,NA
+9/15/2025 19:33:38,Pathan shabnam ,18,Other,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,Grocery/Market,5,NA
+8/7/2025 20:21:04,Muthulakshmi,22,Nilgiris,Yes,NA,Owned,NA,1 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,"School, Workplace, Hospital, Grocery/Market",5,I live in a area where the nature cuddle us so no changes will be helpful
+8/4/2025 19:15:21,Subhiksha M ,20,Namakkal,Yes,NA,Owned,Housing Loan,3 BHK,Independent House,Semi - Furnished,Yes,500000.0,"School, College, Hospital, Railway Station",5,Groceries and textiles 
+8/4/2025 19:22:15,Susmi venkat,18,Namakkal,No,Studies,Rented,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,20000.0,College,4,NA
+8/4/2025 19:30:24,KIRUBAVATHI S ,19,Namakkal,Yes,NA,Owned,NA,1 BHK,Independent House,Unfurnished,No,5000.0,School,5,NA
+8/6/2025 21:06:39,Kiranesh R V,19,Namakkal,Yes,Yes,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,5000.0,"School, College, Workplace, Hospital",5,NA
+8/6/2025 23:19:19,Selva,18,Namakkal,No,For quality study ,Rented,Inherited from parents or relatives,1 BHK,Flat,Semi - Furnished,No,5000.0,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,...
+8/7/2025 7:09:00,Krishnapriya K,21,Namakkal,No,Am on college (Chennai),Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2500000.0,"School, Hospital, Grocery/Market",4,NA
+9/25/2025 10:17:20,Heema ,22,Namakkal,No,Doing higher studies in chennai,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,2500000.0,Grocery/Market,5,No door to door waste collection facility is there. It will be better if they improve it 
+8/5/2025 1:25:59,Ashiyafarhana,20,Nagapattinam,Yes,NA,Owned,NA,1 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,School,1,Bathroom 
+8/6/2025 20:09:20,DHARSHINI S,19,Mayiladuthurai,No,Due to my father's government job that he got before his marriage.,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,No,1000000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,"Government should maintain good cleanliness. As we all know, most of the funds allotted are corrupted by Politicians"
+9/14/2025 22:30:22,R MAHALAKSHMI ,18,Mayiladuthurai,No,For studies ,Rented,NA,4 BHK or more,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, Hospital, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+9/14/2025 22:42:16,Kamali Mathavaraj,17,Mayiladuthurai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,1000000.0,"School, Hospital, Grocery/Market",4,NA
+8/4/2025 19:36:41,Gnanambal,60,Madurai,Yes,NA,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,5000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport",4,NA
+8/5/2025 22:38:39,Kishore ar,23,Madurai,No,College ,Rented,NA,1 BHK,Flat,Semi - Furnished,Yes,15000.0,"School, College, Workplace, Hospital, Grocery/Market, Airport",4,NA
+9/14/2025 23:21:11,M Shanmugavalli,17,Madurai,No,My father first got a job in here and from that time we settled here,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 20:15:40,Swetha,26,Krishnagiri,No,Work,Rented,NA,1 BHK,Independent House,Fully Furnished,No,6500.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/5/2025 21:02:05,K.Monikashri,21,Krishnagiri,No,Parent's workplace,Rented,NA,2 BHK,Flat,Semi - Furnished,No,7000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Proper municipal water service
+8/9/2025 8:21:28,vetriselvan,18,Krishnagiri,No,For Education,Rented,Single Payment,3 BHK,Independent House,Semi - Furnished,Yes,7500000.0,"Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/9/2025 13:17:11,S. Ritika,20,Krishnagiri,No,Staying now in hostel for my education,Owned,Single Payment,2 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 11:06:51,SHOBIKA SRI M S ,17,Krishnagiri,Yes,NA,Owned,Housing Loan,1 BHK,Independent House,Unfurnished,No,1000000.0,Grocery/Market,4,NA
+9/14/2025 22:34:00,Mahashree.B,17,Karur,No,Study purpose ,Rented,NA,2 BHK,Flat,Unfurnished,Yes,10000.0,Hospital,4,Need a huge living space
+8/4/2025 18:41:09,Srividya ,50,Kancheepuram,No,Work,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,6000000.0,"Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,More shops and facilities 
+8/4/2025 22:30:41,Lavanya Shunmugam,42,Kancheepuram,No,Work,Owned,Housing Loan,2 BHK,Flat,Unfurnished,No,4000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,Proper Drainage and flood water relief 
+8/6/2025 21:44:30,J Shanmuga Priya,20,Kancheepuram,No,For College Studies,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,2000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Better Transportation facilities 
+8/7/2025 21:29:17,Ashwin S ,20,Kancheepuram,No,More Opportunities in Urban ,Owned,Housing Loan,2 BHK,Flat,Semi - Furnished,Yes,4000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,Direct Sewage System
+8/8/2025 10:21:06,Kaviya Dharshini U,18,Kancheepuram,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,No,2491609.6909786644,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+9/15/2025 8:59:04,R A LINNEYSHA,18,Kancheepuram,No,Shifted from native due to proximity to father office,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,2100000.0,"School, College, Workplace, Hospital, Grocery/Market",3,Train connectivity
+8/4/2025 19:02:35,Sanjita Arutselvi ,20,Kallakurichi,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Fully Furnished,Yes,30000.0,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/8/2025 9:28:15,BIRUNDHA S ,19,Kallakurichi,No,I am studying in Chennai ,Owned,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,No,500000.0,"School, Hospital",5,NA
+8/4/2025 19:27:39,Balapriya. J,19,Erode,No,Iam a clg student ,Rented,NA,3 BHK,Its a hostel,Semi - Furnished,Yes,120000.0,"School, College, Hospital, Public Amenities (parks, gyms, etc.)",1,NA
+8/4/2025 21:43:36,A.Sarnneta,20,Erode,Yes,NA,Owned,Housing Loan,1 BHK,Independent House,Semi - Furnished,No,2500000.0,"School, College, Hospital, Grocery/Market",5,NA
+8/5/2025 19:41:16,Siva Sudharsan ,21,Erode,Yes,NA,Rented,Inherited from parents or relatives,4 BHK or more,Independent House,Semi - Furnished,Yes,2500.0,"School, College, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 21:26:05,Madhusri S ,18,Erode,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Tiled house ,Unfurnished,No,100000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/7/2025 20:27:44,Parthipa.S.C ,22,Erode,No,NA,Rented,Inherited from parents or relatives,1 BHK,Flat,Unfurnished,Yes,2491609.6909786644,College,4,NA
+8/16/2025 12:31:59,Parthipa.S.C ,23,Erode,Yes,If yes,Owned,NA,2 BHK,Independent House,Semi - Furnished,No,50000.0,School,1,NA
+8/4/2025 22:18:17,Divya P,19,Dindigul,No,there is no college  in near  my native,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,2500.0,"School, Hospital",4,extra space
+8/6/2025 20:47:42,Suguthan,20,Dindigul,No,Studing college ,Rented,NA,1 BHK,Independent House,Semi - Furnished,No,20000.0,College,1,"  Better experience 
+"
+8/7/2025 20:21:38,KARTHICK ,23,Dindigul,No,Studying ,Rented,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,45000.0,College,3,NA
+8/12/2025 22:08:21,Maha shree,22,Dindigul,Yes,NA,Owned,Housing Loan,1 BHK,Independent House,Unfurnished,No,7000000.0,"School, College, Hospital, Grocery/Market",5,NA
+8/17/2025 12:13:32,Sharmitha M ,22,Dindigul,No,For bussiness,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,6000000.0,"School, Hospital, Grocery/Market, Railway Station",5,NA
+8/6/2025 20:47:42,Daniel Basith .D,20,Dharmapuri,Yes,NA,Owned,NA,3 BHK,Flat,Fully Furnished,Yes,50000.0,"School, College, Workplace",2,NA
+8/8/2025 23:15:19,Mughilan k,20,Dharmapuri,Yes,NA,Rented,NA,2 BHK,Flat,Fully Furnished,Yes,30000.0,"Workplace, Hospital, Grocery/Market",2,NA
+9/14/2025 22:33:32,SASTIKA A ,17,Dharmapuri,No,For studying ,Rented,NA,1 BHK,Independent House,Unfurnished,Yes,5100.0,School,3,NA
+8/2/2025 22:23:10,Kayalvizhi,20,Cuddalore,No,NA,Rented,NA,1 BHK,Flat,Unfurnished,No,4000.0,College,2,Renew the building
+8/6/2025 21:50:08,BOOMIKA.A,19,Cuddalore,Yes,I AM PURSUING BY UG DEGREE IN CHENNAI ( STAYING AT HOSTEL ),Owned,Single Payment,1 BHK,Independent House,Semi - Furnished,Yes,500000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,"WE NEED A PLACE TO TREAT THE STREET DOGS AND MAINTAIN THEM IN GOOD CONDITION, WANT SOME PRIVACY FROM NEIGHBOURS ( ONLY PEEKY ONES ) , NEED MORE KIDS AREA TO PLAY ( SHOULD BE SAFE FOR THEM ) NEEDED QUALITY LIBRARY FOR ACCESSING.ITHELAM THERINJA, NEENGA KATI THARUVINGALA I? F YES NA HAPPY...."
+8/19/2025 20:40:33,Saranya,19,Cuddalore,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,Yes,8000000.0,"School, Grocery/Market",5,NA
+8/25/2025 9:19:22,Ragul,37,Cuddalore,Yes,NA,Government Quarters,Government/Company-provided housing,2 BHK,Flat,Unfurnished,Yes,5000.0,"College, Hospital, Grocery/Market",5,NA
+9/15/2025 13:19:11,Sandhiya.A,20,Cuddalore,No,Study,Rented,Single Payment,1 BHK,Independent House,Fully Furnished,No,39000.0,College,3,NA
+8/4/2025 20:21:00,Senthil ,30,Coimbatore,Yes,Yes,Rented,Single Payment,4 BHK or more,Independent House,Fully Furnished,Yes,2491609.6909786644,College,5,NA
+8/4/2025 21:32:32,BRINDA P,19,Coimbatore,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,I wish it had yoga centre for women
+8/4/2025 21:44:36,M. Kanishka ,19,Coimbatore,No,For my Higher studies ,Rented,NA,1 BHK,Flat,Semi - Furnished,Yes,7500.0,College,2,NA
+8/4/2025 22:16:07,Shakthi G,17,Coimbatore,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,40000.0,"School, College, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",5,More often visits for garbage collection 
+8/7/2025 20:28:53,Kamalachandran ,24,Coimbatore,Yes,NA,Rented,NA,2 BHK,Independent House,Unfurnished,No,10000.0,"Public Amenities (parks, gyms, etc.)",5,NA
+8/8/2025 10:29:36,Nivetha M ,20,Coimbatore,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,No,2000000.0,School,5,NA
+8/8/2025 20:11:13,Sabari ,18,Coimbatore,No,For higher studies ,Government Quarters,Government/Company-provided housing,1 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,College,4,NA
+8/27/2025 21:05:44,Sarojasanker,76,Coimbatore,No,NA,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,No,7000000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport",4,NA
+8/27/2025 21:10:40,Neelamani Ramanathan,79,Coimbatore,No,Staying with daughter in Chennai ,Rented,Housing Loan,4 BHK or more,Independent House,Semi - Furnished,Yes,8000000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+9/25/2025 10:21:38,Gayathri Magheswaran ,21,Coimbatore,No,College ,Rented,Inherited from parents or relatives,1 BHK,Hostel,Semi - Furnished,No,36000.0,College,3,Water/food facilities 🙃
+8/2/2025 22:12:42,Devadharshini S ,19,Chennai ,No,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,10000.0,College,4,NA
+8/3/2025 9:43:01,GOKULA PRIYA R ,19,Chennai,Yes,NA,Leased,NA,1 BHK,Flat,Unfurnished,No,500000.0,"School, College, Hospital, Grocery/Market",5,Roads
+8/3/2025 9:46:07,Bhuvaneswari R,21,Chennai,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,10500.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/3/2025 10:32:21,MALINI K,20,Chennai,No,Study's ,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,19333.333333333332,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/4/2025 18:33:58,Sahana,19,Chennai,Yes,NA,Government Quarters,Government/Company-provided housing,3 BHK,Independent House,Unfurnished,Yes,65000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 19:29:12,Prithiv raj ,19,Chennai,No,Due to studies i moved to chennai,Government Quarters,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,Yes,10000.0,School,3,NA
+8/4/2025 19:40:51,Savitri,75,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,3000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 19:57:43,Nivedha,19,Chennai,No,Parents moved to city for better opportunities ,Rented,NA,2 BHK,Flat,Unfurnished,Yes,30000.0,"School, College, Workplace, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",4,Better roads and waste disposal
+8/4/2025 20:08:29,Niranjanaa.A,19,Chennai,No,Because my dad had a job here,Owned,Single Payment,4 BHK or more,Flat,Unfurnished,Yes,10000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 20:10:46,JYOTSNI R ,20,Chennai,No,"My native place is a small village,since both my parents are working and also due to my education we are staying in Chennai. ",Owned,Housing Loan,2 BHK,Flat,Semi - Furnished,Yes,3011000.0,"School, Hospital, Grocery/Market",5,NA
+8/4/2025 20:11:10,Advik,19,Chennai,Yes,NA,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,30000.0,College,5,NA
+8/4/2025 20:12:14,Harini,20,Chennai,Yes,NA,Rented,Government/Company-provided housing,1 BHK,Hostel ,Semi - Furnished,No,5000.0,College,1,"No space, totally cramped "
+8/4/2025 20:28:11,N.R KeshavKrishna,20,Chennai,No,its a developing village,Owned,Inherited from parents or relatives,3 BHK,apartment,Unfurnished,Yes,2491609.6909786644,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 20:28:30,nimisha ,24,Chennai,Yes,NA,Rented,NA,3 BHK,portion type,Semi - Furnished,No,16000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,parking space
+8/4/2025 20:34:37,Tejaswini S,18,Chennai,Yes,NA,Rented,NA,3 BHK,Flat with only 2 houses ,Semi - Furnished,Yes,30000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 20:36:00,Dhoni Gautham ,20,Chennai,No,Education ,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,17000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 20:37:44,Manasa ,18,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,2750000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 20:43:30,Shalini S ,20,Chennai,No,Working ,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,No,3775571.4285714286,"School, Hospital, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 21:06:36,Shreenithi ,20,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Flat,Fully Furnished,Yes,28000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 21:11:19,Soumyaa,19,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Semi - Furnished,Yes,22000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,Better and quicker drainage system during monsoon 
+8/4/2025 21:11:36,Abirami,21,Chennai,No,Job,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,20000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 21:22:36,Muthuramalakshmi ,21,Chennai,No,"Better education opportunities ,career growth,family support and stability,exposure to diverse culture",Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,15000.0,"School, College, Hospital, Grocery/Market, Railway Station",4,"Road repairs and resurfacing are needed in our locality, particularly after the recent drainage works, as potholes and uneven surfaces are causing traffic issues, navigation is difficult due to poor road conditions, and there are safety concerns for pedestrians and vehicles."
+8/4/2025 21:23:38,p.s ,20,Chennai,No,For my college + my mother found a nice job in the city so we relocated. ,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,13000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,"More green spaces. 
+Currently they're constructing a very unnecessary flyover (which has multiple PILs filed against it) so I'd also like to see less corruption, and more well informed development projects. "
+8/4/2025 21:33:17,Vijithavanathi J,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,Yes,254000.0,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/4/2025 21:43:54,Raja,21,Chennai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,12000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,Roads and drainage systems could be made better.
+8/4/2025 21:44:17,Josephine,19,Chennai,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,50000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/4/2025 22:33:06,K.Anujan,20,Chennai,No,Parents shifted here due to work,Owned,Housing Loan,4 BHK or more,Independent House,Unfurnished,Yes,16250000.0,School,5,Just better roads fr
+8/4/2025 22:43:04,Venkateshwaran S,21,Chennai,No,My parents are now settled away from my native place,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,4500000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,"Less traffic, more friendly neighbors"
+8/4/2025 23:05:39,Sandhiya S ,19,Chennai,No,"Job, Family ,Studies",Owned,Housing Loan,3 BHK,Flat,Semi - Furnished,Yes,5750000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 0:48:31,Sara,20,Chennai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,5004250.0,"School, Hospital, Grocery/Market, Railway Station",4,NA
+8/5/2025 1:17:32,Siddhesh,21,Chennai,Yes,NA,Rented,NA,2 BHK,Flat,Unfurnished,Yes,30000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,"There are so many schools nearby, they cause a lot of road congestion. It would be nice if some of them relocated elsewhere"
+8/5/2025 7:36:35,Muhil,20,Chennai,No,Educations,Rented,Single Payment,2 BHK,Flat,Fully Furnished,Yes,25000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 8:13:54,Vasundaraa ,20,Chennai,No,College ,Rented,NA,1 BHK,Flat,Semi - Furnished,No,5000.0,College,2,NA
+8/5/2025 10:01:45,Amaraja Vijayakumar,23,Chennai,Yes,NA,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,45000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/5/2025 15:39:55,Asmita Padmanabhan ,19,Chennai,Yes,NA,Owned,Housing Loan,4 BHK or more,Flat,Semi - Furnished,Yes,10000000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,Transport it to r a puram pls. Near my frnds and sabhas. Thanks.
+8/5/2025 15:52:36,K.Mirudhula,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,No,8000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,I need metro station nearby my house
+8/5/2025 16:23:26,Amiya,20,Chennai,No,Work and family,Rented,NA,3 BHK,Flat,Unfurnished,Yes,37500.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/5/2025 17:48:57,Yoga,19,Chennai,No,Education ,Owned,NA,2 BHK,Independent House,Semi - Furnished,Yes,2750000.0,"School, College, Hospital, Grocery/Market, Railway Station",5,"Proper maintenance of drainage routes and road,waste disposal.."
+8/5/2025 18:02:47,Kanishka A S,19,Chennai,Yes,NA,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,27000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,It would be helpful if the traffic rate was less
+8/5/2025 18:17:51,R. Mirudhula,19,Chennai,No,there are no schools nearby and due to my parents' work commitments.,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,28000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 18:18:51,Adithya,19,Chennai,Yes,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,28000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Proper Drainage during rainy season and proper flow of electricity with power distruptions and fluctuations.
+8/5/2025 18:30:35,Anannya ,19,Chennai,Yes,NA,Owned,Housing Loan,3 BHK,Flat,Fully Furnished,Yes,75000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,Better roads
+8/5/2025 18:32:24,Tharun,19,Chennai,Yes,NA,Owned,Housing Loan,4 BHK or more,Independent House,Unfurnished,Yes,16250000.0,"Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Better flood resilient water system
+8/5/2025 18:32:45,Jeysri GS ,20,Chennai,Yes,NA,Rented,NA,1 BHK,Independent House,Semi - Furnished,Yes,12000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/5/2025 18:54:24,SRI LAKSHMI ,19,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Unfurnished,No,5872727.2727272725,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/5/2025 18:56:50,Harsha Vardhan R,19,Chennai,No,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Semi - Furnished,No,500000.0,"School, Hospital, Grocery/Market",5,Proper waste disposal system and regular maintenance of public spaces
+8/5/2025 19:07:22,Senthil ,45,Chennai,No,Yes,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,18000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/5/2025 19:18:12,Sundhar BM,20,Chennai,No,Education for me and job for my father are in Chennai,Owned,Single Payment,3 BHK,Independent House,Unfurnished,Yes,1000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Mini bus around locality can be provided
+8/5/2025 19:20:13,Irfana A,19,Chennai,Yes,NA,Rented,NA,2 BHK,Independent House,Fully Furnished,No,10000.0,"Workplace, Hospital, Grocery/Market, Railway Station, Airport",4,NA
+8/5/2025 19:31:00,Madhavan M,19,Chennai,Yes,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,9000.0,Railway Station,3,Few more trees and need some space becoz these roads are filled with vehicles 
+8/5/2025 19:35:00,Nandakishore ,19,Chennai,No,Studies,Government Quarters,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,No,55000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 19:50:00,Swetha R,21,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,2750000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/5/2025 19:52:15,Harshita Miranda,22,Chennai,Yes,NA,Owned,Single Payment,3 BHK,Flat,Unfurnished,No,9987500.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,"Better Roads. 
+More Eateries and Apparel stores. "
+8/5/2025 20:11:28,Prem Sumanth,19,Chennai,Yes,NA,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,20000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,"Control over street dogs, Traffic regulation in nearby streets"
+8/5/2025 20:32:42,Smrithy Bala ,19,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,5500000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/5/2025 22:39:56,Madhumitha M,19,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,3500000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/5/2025 23:21:33,Adithya Vijay,20,Chennai,Yes,NA,Owned,Housing Loan,4 BHK or more,Independent House,Unfurnished,Yes,20000000.0,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Better roads
+8/5/2025 23:23:19,Vishal R ,19,Chennai,No,Settled in Chennai at early itself ,Owned,NA,2 BHK,Independent House,Unfurnished,Yes,3775571.4285714286,"School, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 0:13:01,Muhammed Nihal ,19,Chennai,Yes,NA,Rented,NA,2 BHK,Flat,Unfurnished,Yes,12000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,I want to change my area. I got tired of it.
+8/6/2025 8:09:51,Dharshini S,18,Chennai,Yes,NA,Government Quarters,Government/Company-provided housing,1 BHK,Flat,Semi - Furnished,Yes,10000.0,"School, Hospital, Grocery/Market",4,NA
+8/6/2025 8:37:37,Monasree ,21,Chennai,No,"Due to school, college and office location ",Government Quarters,NA,2 BHK,Flat,Unfurnished,No,30000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/6/2025 9:25:57,Mahalakshmi ,32,Chennai,No,Job,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,No,7000000.0,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/6/2025 10:20:47,Hariharan,20,Chennai,No,Oppurtunities ,Owned,Single Payment,2 BHK,Flat,Fully Furnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/6/2025 11:23:51,Thirumurugan K,21,Chennai,No,Work,Rented,NA,3 BHK,Flat,Unfurnished,Yes,35000.0,Railway Station,4,NA
+8/6/2025 16:04:13,Varunessh S,19,Chennai,No,I was born and brought up in Chennai,Owned,Inherited from parents or relatives,3 BHK,Flat,Semi - Furnished,Yes,5000000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/6/2025 19:47:21,Saivarsha A ,19,Chennai,No,For Studies purpose ,Rented,NA,2 BHK,Flat,Fully Furnished,Yes,6500.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 19:53:30,Sariga Shree V ,20,Chennai,No,Education purpose ,Rented,NA,1 BHK,Flat,Fully Furnished,Yes,7000.0,"College, Hospital, Railway Station",4,NA
+8/6/2025 20:01:45,Rithik,19,Chennai,Yes,NA,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,40000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Theatres nearby 
+8/6/2025 20:05:23,Ojaskrisshnan,20,Chennai,Yes,NA,Owned,Single Payment,2 BHK,Flat,Semi - Furnished,Yes,3011000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,Roads
+8/6/2025 20:12:00,Shivani C A,19,Chennai,No,My father works here.,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,19333.333333333332,College,5,NA
+8/6/2025 20:31:53,Mownika B ,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,No,14000.0,Hospital,5,"Wall decoration , lighting setup and some cupboard works "
+8/6/2025 20:33:19,Swayamprabha,20,Chennai,Yes,NA,Owned,NA,4 BHK or more,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 20:46:10,M. GUNASEKARAN ,51,Chennai,No,For occupation ,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,15000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/6/2025 20:53:03,B. Geetha ,17,Chennai,No,Because my father is working in chennai ,Rented,NA,1 BHK,Independent House,Fully Furnished,Yes,6000.0,School,5,Happiness 
+8/6/2025 21:05:33,Kolamachan ,22,Chennai,No,"No jobs, in my native so moved ",Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,8000000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,Want it to be clean like America or Europe 
+8/6/2025 21:10:26,Sangamitra Raghuraman ,19,Chennai,Yes,NA,Owned,Single Payment,3 BHK,Flat,Unfurnished,Yes,20000000.0,"Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,A swimming pool perhaps
+8/6/2025 21:24:24,Rithika ,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,4401400.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Clean and proper roads
+8/6/2025 21:24:26,Prateeksha Balakumar ,20,Chennai,No,college is not in my native,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,9500000.0,"School, College, Workplace, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",5,should be bigger
+8/6/2025 21:36:47,Saarika ,18,Chennai,No,NA,Rented,NA,1 BHK,Independent House,Unfurnished,No,8000.0,"School, College",5,NA
+8/6/2025 21:58:33,Soundharya,19,Chennai,Yes,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,No,9500.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/6/2025 22:09:40,Yogalakshmi S.S.,19,Chennai,Yes,NA,Owned,NA,1 BHK,Independent House,Semi - Furnished,No,254000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/6/2025 22:33:47,Hemashankari S,18,Chennai,No,Studies,Government Quarters,NA,2 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"School, Grocery/Market",3,NA
+8/6/2025 22:48:08,Kaarthik S ,21,Chennai,No,To Pursue My Bachelor Education ,Rented,NA,1 BHK,Independent House,Fully Furnished,Yes,4000.0,College,4,NA
+8/6/2025 23:08:46,Adhithya,20,Chennai,No,College,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,30000.0,"College, Hospital, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/6/2025 23:23:25,Pavadharani ,19,Chennai,No,Studies,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,4500000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/6/2025 23:27:42,Vigneswaran V,21,Chennai,Yes,Educational ,Government Quarters,Government/Company-provided housing,2 BHK,Flat,Fully Furnished,Yes,45000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,NA
+8/7/2025 1:48:00,Akash J,19,Chennai,No,For career comport,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,862833.3333333334,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/7/2025 6:53:58,M.Deepalakshmi,17,Chennai,No,Because our school and colleges and my parents job were in chennai,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,10000.0,School,4,NA
+8/7/2025 12:17:28,Manam Dhruti ,19,Chennai,Yes,NA,Rented,NA,3 BHK,Flat,Unfurnished,Yes,40000.0,"School, College, Workplace, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/7/2025 19:35:01,U TEJESHWAR ,18,Chennai,Yes, my father and mother settled in chennai .,Owned,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,4401400.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,"A little more green surrounding, changes are required for modern architecture "
+8/7/2025 20:36:14,Ilanchezhian,41,Chennai,No,Work ,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,7000000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/7/2025 21:30:04,Ashmi Sri Lakshmi R,20,Chennai,No,College studies,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,5000000.0,School,3,Well developed roads
+8/7/2025 21:30:46,Jebisha Sweetylin AM ,20,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,862833.3333333334,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,More spacious living area
+8/7/2025 22:55:45,Vanshika Sivakumar ,20,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,3775571.4285714286,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/8/2025 0:19:31,Sarumathy S,20,Chennai,No,Career,Rented,NA,1 BHK,Room,Semi - Furnished,No,10000.0,College,1,NA
+8/8/2025 10:19:13,Yuvashri G,18,Chennai,No,Study purpose ,Rented,NA,1 BHK,Flat,Fully Furnished,Yes,10000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",3,NA
+8/8/2025 12:48:25,Vaishalli ,19,Chennai,No,For work,Owned,NA,1 BHK,Flat,Semi - Furnished,Yes,3000000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+8/8/2025 20:45:44,Ratish,19,Chennai,No,Mom' work,Government Quarters,NA,3 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/8/2025 21:52:50,Dhanya Dharshini,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,5004250.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/10/2025 10:10:25,Akash,22,Chennai,No,NA,Owned,Inherited from parents or relatives,3 BHK,Flat,Fully Furnished,Yes,3537500.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,More shops and accessible railway routes
+8/10/2025 11:32:46,Ananya ,21,Chennai,No,Work,Owned,NA,3 BHK,Flat,Fully Furnished,Yes,3537500.0,"College, Workplace, Hospital, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+8/10/2025 13:20:49,Trisha Rajesh,21,Chennai,Yes,NA,Owned,Single Payment,3 BHK,Flat,Unfurnished,Yes,9987500.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/11/2025 0:38:14,THILOTHAMA R,19,Chennai,No,For higher studies ,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,34000.0,"Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+8/11/2025 8:35:12,Madhumitha V,21,Chennai,No,For education,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,10000000.0,"School, Public Amenities (parks, gyms, etc.)",5,Railway station
+8/11/2025 22:09:03,Dhanya ,20,Chennai,No,Father's job is here,Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,40000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Less construction that leads to less dust pollution 
+8/12/2025 10:27:00,Sanjay  s,21,Chennai,No,Job,Rented,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,8000.0,Grocery/Market,1,Nothing 😅
+8/12/2025 11:03:11,JEYASHREE N ,21,Chennai,No,Work,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,1600000.0,"School, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,Build a bigger one
+8/12/2025 12:37:16,Barath,21,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,100000.0,"School, Railway Station",1,Water facility
+8/12/2025 12:38:55,M.parthibab,19,Chennai,No,NA,Rented,NA,1 BHK,Independent House,Fully Furnished,No,8000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",1,NA
+8/12/2025 12:42:05,M.parthiban,19,Chennai,No,NA,Rented,NA,1 BHK,Independent House,Fully Furnished,No,8000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",1,NA
+8/12/2025 12:55:57,Santhosh ,18,Chennai,Yes,Good life,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,7000.0,Grocery/Market,4,Mogappair 
+8/12/2025 13:03:51,Samu Samuveal,21,Chennai,Yes,sam,Rented,Inherited from parents or relatives,1 BHK,Independent House,Fully Furnished,Yes,3000.0,"School, College",5,sam
+8/12/2025 13:12:24,Nithish ,19,Chennai,No,NA,Rented,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,4500.0,School,5,Boyzz
+8/12/2025 15:37:01,Navin,20,Chennai,No,Education ,Rented,NA,1 BHK,Independent House,Unfurnished,No,4000.0,College,1,Like
+8/12/2025 18:47:59,Vinothini.M ,20,Chennai,Yes,Vino ,Leased,Government/Company-provided housing,3 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,Workplace,1,Vino 
+8/12/2025 22:25:12,Gayathri M ,21,Chennai,No,Studies ,Rented,Inherited from parents or relatives,1 BHK,Hostel ,Unfurnished,No,34000.0,College,2,Have atleast a semi furnished room
+8/16/2025 14:00:09,Shwetha V,19,Chennai,No,My parents are settled here,Owned,Single Payment,3 BHK,Flat,Unfurnished,Yes,9987500.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,More nature
+8/17/2025 20:34:56,Edwin Joyel J S,20,Chennai,No,Father's occupation and  for better education ,Owned,Single Payment,1 BHK,Flat,Unfurnished,No,1500000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+8/18/2025 7:09:43,NANDHINI S,20,Chennai,No,study,Rented,NA,1 BHK,hostel,Semi - Furnished,No,2491609.6909786644,School,3,NA
+8/19/2025 21:53:09,V.RamKumar Sathwik,17,Chennai,No,becuase i live with my parents,Government Quarters,Government/Company-provided housing,3 BHK,Flat,Unfurnished,Yes,60000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/19/2025 22:15:24,Mahalakshmi S,19,Chennai,No,College,Owned,Housing Loan,1 BHK,Independent House,Unfurnished,Yes,5004250.0,"School, College, Hospital, Grocery/Market, Railway Station",5,NA
+8/19/2025 22:46:42,Surendar J,22,Chennai,No,Moved here before my birth for my father's job,Rented,NA,1 BHK,Independent House,Semi - Furnished,No,12000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,I would like some clean streets
+8/19/2025 22:51:10,Chandirasekar K ,23,Chennai,No,Job,Rented,NA,2 BHK,Flat,Unfurnished,No,11000.0,"Workplace, Hospital, Grocery/Market",3,NA
+8/19/2025 23:19:07,Vishnupriya R ,22,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,1000000.0,"School, Grocery/Market",2,NA
+8/20/2025 11:33:38,Yabez vishal Gs,22,Chennai,Yes,NA,Rented,NA,1 BHK,Independent House,Semi - Furnished,Yes,12000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,NA
+8/25/2025 9:18:12,Kaushik ,35,Chennai,No,Job,Rented,NA,2 BHK,Flat,Unfurnished,Yes,15000.0,"School, Hospital",4,Good roads and proper rain water drainage 
+8/25/2025 9:20:43,Janani,34,Chennai,No,Job ,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,Yes,15000000.0,"College, Workplace, Hospital, Airport",4,NA
+8/27/2025 21:15:49,Ravi Srinivasan,72,Chennai,No,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,Yes,9000000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+9/3/2025 21:17:59,Gargi,44,Chennai,No,job situation poor in native,Government Quarters,NA,3 BHK,govt quarters,Semi - Furnished,Yes,2491609.6909786644,"School, Workplace, Hospital, Grocery/Market, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+9/14/2025 22:13:10,SANDHIYA S,19,Chennai,Yes,NA,Rented,NA,1 BHK,Flat,Fully Furnished,Yes,4500.0,"School, Workplace, Hospital, Grocery/Market",5,NA
+9/14/2025 22:31:18,BOOMIKA S,17,Chennai,No,Education ,Owned,Housing Loan,2 BHK,Independent House,Fully Furnished,Yes,10000.0,Workplace,3,NA
+9/14/2025 22:38:55,Saaniya ,19,Chennai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,3 storage ,Semi - Furnished,No,2491609.6909786644,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,Protection for girls and women 
+9/14/2025 23:05:01,Keerti Sadana S,18,Chennai,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Flat,Unfurnished,Yes,4000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+9/14/2025 23:19:52,MOHAMED ASIF K.S,17,Chennai,Yes,NA,Rented,NA,2 BHK,Rented building ,Semi - Furnished,No,7000.0,School,5,NA
+9/14/2025 23:52:54,KANISHKAR M A ,17,Chennai,No,Due to parents work,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,10000000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,"Change the model of house
+Convert it into AI mode
+"
+9/15/2025 6:19:52,BOOBESWARAN V,17,Chennai,No,My father working in Chennai ,Rented,NA,1 BHK,"Ground floor , First floor only",Fully Furnished,Yes,7000.0,"School, Workplace, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+9/15/2025 6:41:21,Mirudhula K,17,Chennai,No,My parents have settled here after their marriage ,Owned,Housing Loan,1 BHK,Flat,Unfurnished,Yes,1500000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",2,An extra room and little more spacious and a medium sized kitchen
+9/15/2025 7:03:44,SRINIVASAN SAHANA ,19,Chennai,Yes,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,18000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Better public garbage disposal 
+9/15/2025 7:21:38,S.Ananthaa,19,Chennai,No,Studies,Leased,Housing Loan,3 BHK,Independent House,Fully Furnished,No,35000.0,"College, Hospital, Grocery/Market",3,NA
+9/15/2025 7:48:15,Deepika ,20,Chennai,Yes,NA,Owned,NA,3 BHK,Independent House,Unfurnished,No,7000.0,"Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+9/15/2025 10:43:31,Kirushika P,19,Chennai,No,Due to University ,Rented,NA,1 BHK,Flat,Semi - Furnished,Yes,10000.0,"Hospital, Grocery/Market",4,NA
+9/16/2025 8:51:26,KJ Diya,18,Chennai,No,My mom was born and brought up in chennai though her native is the same as my dad and he came to chennai for job prospects ,Rented,NA,2 BHK,Flat,Unfurnished,Yes,20000.0,"School, Workplace, Hospital, Grocery/Market",3,Better drainage infra
+9/20/2025 16:14:57,Nandana Divakar,18,Chennai,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,4401400.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+9/25/2025 10:15:49,Bakia Adithyan S ,19,Chennai,No,Higher Studies ,Rented,NA,1 BHK,Hostel ,Unfurnished,No,2000.0,College,2,I would like to have more plugpoints 
+9/25/2025 10:38:05,Bharath,17,Chennai,No,My parents working in chennai so I was stayed in chennai,Rented,NA,1 BHK,Flat,Unfurnished,No,6000.0,School,4,NA
+9/25/2025 10:48:09,Salama,17,Chennai,No,For studies,Owned,Housing Loan,1 BHK,Independent House,Fully Furnished,Yes,3000000.0,"School, Grocery/Market",5,NA
+9/25/2025 10:50:51,Sivasankari.S,22,Chennai,No,Pursuing master degree ,Rented,NA,4 BHK or more,Flat,Unfurnished,No,6500.0,College,2,NA
+8/4/2025 18:50:03,Vijayalakshmi ,42,Chengalpattu,No,Because my husband working in Chennai.,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,200000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,Around the places should be clean 
+8/4/2025 19:08:43,Jerlin Nishma,21,Chengalpattu,No,Work,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,Yes,2500000.0,"School, Hospital, Grocery/Market",5,NA
+8/4/2025 19:33:43,MANIKANDAN T,21,Chengalpattu,No,For father's business ,Rented,NA,2 BHK,Flat,Fully Furnished,Yes,12000.0,"School, Hospital, Grocery/Market, Railway Station",3,NA
+8/4/2025 20:13:16,Vishnu Balaji R,20,Chengalpattu,No,because of my dad's job ,Rented,NA,3 BHK,Independent House,Semi - Furnished,Yes,10000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Maybe to have a friendly neighbourhood
+8/4/2025 20:59:20,B Priya varthana,19,Chengalpattu,No,Parents work,Owned,Single Payment,2 BHK,Flat,Unfurnished,Yes,2500000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,"Metro,College"
+8/4/2025 21:36:05,Kishore B,20,Chengalpattu,No,Migrated due to financial crises ,Owned,Housing Loan,2 BHK,Flat,Fully Furnished,Yes,3200000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,Wide road needed!!
+8/5/2025 17:19:48,S P Ecialise ,20,Chengalpattu,No,Bought house at that location ,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,3000000.0,"School, Workplace, Hospital, Railway Station",3,NA
+8/5/2025 18:06:24,Arul Prasanth K,19,Chengalpattu,No,"coz, i am staying hostel for my studies",Rented,NA,1 BHK,hostel room,Semi - Furnished,Yes,27000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",3,NA
+8/5/2025 18:39:22,Nirmal Kumar S,19,Chengalpattu,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,Yes,5000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Proper roads
+8/5/2025 19:49:28,Harini S ,21,Chengalpattu,No,My dad works here and so we settled here,Owned,Single Payment,2 BHK,3 floors each floor one family lives,Unfurnished,Yes,7000.0,"School, College, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,Good road
+8/6/2025 19:50:42,Sanjay Kandasamy S,19,Chengalpattu,No,Education ,Rented,NA,2 BHK,Independent House,Unfurnished,No,13000.0,"Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Better waste disposal 
+8/6/2025 21:26:38,Venkat,36,Chengalpattu,No,For working,Rented,NA,2 BHK,Flat,Semi - Furnished,No,7000.0,"School, Hospital, Grocery/Market",3,People living in this area
+8/6/2025 21:52:58,Gokulram,19,Chengalpattu,No,College,Rented,Single Payment,1 BHK,Independent House,Unfurnished,Yes,6000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,NA
+8/7/2025 7:09:51,Manoj,20,Chengalpattu,No,Because of work ,Owned,NA,1 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,"I’d like better roads and cleaner surroundings in my living area. A few kilometers away from my area, people throw medical waste and animal skins into the open and rivers , which is very unhygienic"
+8/7/2025 7:23:41,Ahalya V S,20,Chengalpattu,No,Workplace for my parents (Native is a village),Owned,Housing Loan,3 BHK,Independent House,Unfurnished,Yes,25000.0,"School, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+8/10/2025 13:44:56,ANU,19,Chengalpattu,No,MY STUDIES,Rented,NA,1 BHK,Flat,Semi - Furnished,Yes,8000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+8/16/2025 14:58:02,Vignesh S,23,Chengalpattu,No,Work,Rented,Single Payment,1 BHK,PG,Semi - Furnished,Yes,8500.0,"Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+8/20/2025 2:20:30,Ananyalakshmi V K ,19,Chengalpattu,No,Father's job,Owned,Housing Loan,2 BHK,Flat,Semi - Furnished,Yes,3000000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,Metro extension 
+9/15/2025 6:29:48,Lavanya. S,17,Chengalpattu,Yes,NA,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,11000.0,School,5,Good bus facility 
+9/15/2025 8:00:51,KOWSALYA. M,17,Chengalpattu,No,NA,Owned,Housing Loan,2 BHK,Flat,Fully Furnished,Yes,3700000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,Facilities 
+9/15/2025 9:14:16,NITHYASRI A,17,Chengalpattu,No,For work,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,1000000.0,College,4,NA
+9/14/2025 22:29:49,Aruna .C,18,Ariyalur,No,For studies ,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 11:45:49,T.B.Ramasami,90,Tiruvannamalai,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Unfurnished,No,1000000.0,"Hospital, Grocery/Market",5,NA
+9/25/2025 11:53:36,P. Theynralarasi,17,Tirupathur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,Yes,900000.0,"Workplace, Grocery/Market",5,NA
+9/25/2025 12:15:38,M.Nandhini,18,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,No,525000.0,School,5,NA
+9/25/2025 12:29:41,Archana A,19,Tiruvallur,No,For my parents occupation and my studies.,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,3000000.0,"School, College, Hospital, Grocery/Market",5,"It would be helpful , if there are public amenities in my surroundings."
+9/25/2025 12:33:03,Kamali Mathavaraj,17,Mayiladuthurai,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,Yes,1000000.0,"School, Workplace, Hospital",4,NA
+9/25/2025 12:46:55,Keertana,19,Kancheepuram,No,"Not quite sure, but i was born and brought up here in Chennai.",Owned,Single Payment,3 BHK,Flat,Unfurnished,Yes,13000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,"Work on the lighting, maybe."
+9/25/2025 13:17:33,KANISHKA K ,19,Tiruvarur,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,No,2491609.6909786644,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+9/25/2025 13:20:58,DHARSHINI S,19,Mayiladuthurai,No,Due to parents job,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,1000000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",2,Maintenance of sanitary in corporation
+9/25/2025 13:29:07,Siva Sujitha ,19,Tirunelveli,No,College,Owned,Inherited from parents or relatives,2 BHK,Independent House,Fully Furnished,No,2491609.6909786644,Grocery/Market,5,NA
+9/25/2025 13:39:27,Rishwanth Darun,27,Chennai,No,Parent’s work place,Government Quarters,Government/Company-provided housing,3 BHK,Flat,Unfurnished,Yes,20000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 14:15:18,K,22,Chennai,No,"Evolve, explore nd exposure",Owned,Single Payment,4 BHK or more,Independent House,Fully Furnished,Yes,2491609.6909786644,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 15:19:47,Bhuvana priya R ,19,Tiruvallur,No,Occupation ,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,9000.0,"School, Grocery/Market, Railway Station",3,NA
+9/25/2025 18:24:50,Asmathul ,22,Vellore,No,For higher studies ,Owned,Housing Loan,4 BHK or more,Independent House,Semi - Furnished,Yes,3000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+9/25/2025 18:31:56,Puja.S,21,Chengalpattu,No,Education ,Rented,NA,2 BHK,Independent House,Semi - Furnished,No,12000.0,College,3,Train facility 
+9/25/2025 21:51:18,rianna,20,Thoothukudi (Tuticorin),Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,School,4,NA
+9/25/2025 22:34:43,K.Sri bhavana ,19,Thanjavur,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Fully Furnished,Yes,8000000.0,School,4,NA
+9/26/2025 10:56:40,Balasubramaniyan.G,74,Thanjavur,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,2000000.0,"School, Grocery/Market",4,College
+9/26/2025 10:58:51,Dhivya,45,Thanjavur,No,Work,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,4000000.0,"School, Workplace, Grocery/Market",5,NA
+9/26/2025 11:00:40,Mohan,40,Chengalpattu,Yes,NA,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,6000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+9/26/2025 11:05:36,Nagarajan,60,Chennai,No, For Work,Owned,Single Payment,3 BHK,Flat,Unfurnished,No,500000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+9/28/2025 19:04:27,Saranya Kandasamy ,21,Salem,Yes,NA,Owned,NA,1 BHK,Own house ,Fully Furnished,Yes,2491609.6909786644,"School, Workplace, Hospital, Grocery/Market",5,NA
+10/1/2025 12:48:04,Sharada,21,Chennai,Yes,NA,Rented,NA,2 BHK,Flat,Unfurnished,Yes,25000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/1/2025 12:57:27,ARAVIND S,18,Chennai,Yes,NA,Owned,Government/Company-provided housing,3 BHK,Flat,Unfurnished,Yes,20000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Road quality
+10/6/2025 21:45:14,Hiranmayee Venkataramanan,25,Chennai,Yes,NA,Rented,NA,2 BHK,Semi independent ,Fully Furnished,Yes,27000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Replace a tasmac 
+10/9/2025 8:42:19,Manikandan ,40,Viluppuram,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,6000000.0,School,5,Public transport facility 
+10/9/2025 8:44:06,Ayyanar,48,Viluppuram,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,8000000.0,School,5,Public transport facility 
+10/9/2025 9:17:05,Prithiv Raj J ,18,Chennai,No,College,Owned,NA,1 BHK,Flat,Fully Furnished,Yes,2491609.6909786644,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 9:18:20,Sandhi,40,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,1 BHK,Independent House,Unfurnished,Yes,1000000.0,School,3,"Public transport, market facility."
+10/9/2025 9:20:08,Athithyan v ,18,Coimbatore,Yes,NA,Rented,NA,3 BHK,Independent House,Fully Furnished,Yes,13000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+10/9/2025 9:20:53,Kanimozhi ,45,Erode,No,Work ,Leased,NA,1 BHK,Independent House,Unfurnished,Yes,200000.0,"School, Grocery/Market",4,College 
+10/9/2025 9:27:20,Pugazh Mani B ,20,Chennai,No,For development ,Rented,NA,2 BHK,Flat,Fully Furnished,Yes,15000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,Water is highly contaminated it should be purified 
+10/9/2025 9:28:07,Aravind g,18,Thoothukudi (Tuticorin),No,For studies,Rented,NA,1 BHK,Flat,Semi - Furnished,No,5000.0,"School, Grocery/Market",5,NA
+10/9/2025 9:28:37,Sumathi,38,Viluppuram,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,1000000.0,School,4,Market and college 
+10/9/2025 9:30:41,Swathi ,24,Coimbatore,Yes,NA,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,10000.0,"School, College, Workplace, Hospital, Grocery/Market",4,NA
+10/9/2025 9:33:00,Thejuswini Abirami ,19,Tiruchirappalli (Trichy),No,I am pursuing my degree in Trichy,Rented,NA,1 BHK,PG Hostel,Semi - Furnished,No,5000.0,School,5,NA
+10/9/2025 9:34:44,Nirmala,45,Viluppuram,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,1200000.0,Grocery/Market,4,NA
+10/9/2025 9:36:21,Kumaraguru V ,19,Tiruchirappalli (Trichy),Yes,NA,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,8500.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",2,NA
+10/9/2025 9:37:20,Loga prakasham,35,Chennai,No,Work ,Rented,NA,3 BHK,Flat,Fully Furnished,Yes,50000.0,"School, Workplace, Grocery/Market",5,Cleanliness 
+10/9/2025 9:38:47,SELVA LAKSHMI A,20,Tenkasi,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,Yes,700000.0,"School, College, Hospital, Grocery/Market",5,Workplace
+10/9/2025 9:39:02,Aasath,20,Chennai,No,Yes,Rented,Single Payment,1 BHK,Independent House,Fully Furnished,No,10000.0,College,5,NA
+10/9/2025 9:39:44,Susmitha tina,32,Chennai,Yes,NA,Owned,Single Payment,2 BHK,Flat,Unfurnished,Yes,6000000.0,"College, Hospital, Grocery/Market, Railway Station",5,Drainage cleaning 
+10/9/2025 9:39:57,Praveen Sagar ,18,Tiruchirappalli (Trichy),No,For my education ,Owned,NA,2 BHK,Independent House,Unfurnished,Yes,1500000.0,College,5,Change paint 
+10/9/2025 9:40:30,Naveen ,18,Thanjavur,Yes,NA,Owned,NA,2 BHK,Independent House,Unfurnished,Yes,3018750.0,School,5,Interiors
+10/9/2025 9:42:24,MANOJ KUMAR V ,24,Chennai,No,NA,Rented,NA,1 BHK,Flat,Unfurnished,No,9000.0,Railway Station,3,NA
+10/9/2025 9:43:49,Arunprasath M ,18,Chennai,No,Study purposes,Rented,NA,1 BHK,Hostels,Semi - Furnished,Yes,6000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,"Peace
+"
+10/9/2025 9:44:17,sumedhaa sukumar,20,Tiruchirappalli (Trichy),No,i am currently pursing degree in trichy.,Rented,NA,1 BHK,hostel,Fully Furnished,No,12100.0,"College, Workplace, Hospital, Grocery/Market, Airport",5,NA
+10/9/2025 9:46:56,Prasanth ,25,Coimbatore,No,Work ,Rented,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,10000.0,"School, College, Workplace, Hospital, Grocery/Market",4,NA
+10/9/2025 9:47:46,Prince premnath,28,Chennai,Yes,NA,Owned,Single Payment,2 BHK,Flat,Unfurnished,Yes,10000000.0,"College, Grocery/Market, Railway Station",4,NA
+10/9/2025 9:50:25,Surya ,22,Namakkal,No,Family situation ,Rented,NA,1 BHK,Independent House,Semi - Furnished,No,3000.0,School,3,NA
+10/9/2025 9:51:30,Sathish,35,Chennai,No,Work ,Leased,Single Payment,1 BHK,Independent House,Unfurnished,No,500000.0,Grocery/Market,3,Transport 
+10/9/2025 9:52:23,Soundararaj,19,Tirunelveli,No,School,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,4000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 9:53:20,Sivabalan S S ,19,Tiruvallur,No,Student,Rented,NA,1 BHK,Independent House,Semi - Furnished,No,3500.0,"School, Grocery/Market",3,Railway station 
+10/9/2025 9:54:56,Mathan,18,Chennai,No,NA,Owned,NA,1 BHK,Independent House,Unfurnished,No,5000.0,School,1,NA
+10/9/2025 9:54:57,Bhuvaneshwari ,32,Tiruchirappalli (Trichy),No,Work ,Government Quarters,Government/Company-provided housing,2 BHK,Flat,Unfurnished,Yes,600000.0,Grocery/Market,4,NA
+10/9/2025 9:56:34,Thiyagu,55,Chennai,No,Work,Owned,Single Payment,3 BHK,Independent House,Unfurnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 9:58:15,Prasanth,25,Chennai,No,Work,Owned,Housing Loan,4 BHK or more,Flat,Semi - Furnished,Yes,10000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/9/2025 9:59:52,Ramu,57,Vellore,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Fully Furnished,Yes,7000000.0,"College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 10:02:10,S R VENKATANARAYANAN ,18,Chengalpattu,No,..,Owned,NA,2 BHK,Independent House,Fully Furnished,Yes,1000000.0,School,2,NA
+10/9/2025 10:02:23,Balaji,49,Vellore,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Unfurnished,Yes,5000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",3,NA
+10/9/2025 10:05:45,Arjun,45,Chennai,Yes,NA,Government Quarters,Government/Company-provided housing,1 BHK,Independent House,Semi - Furnished,Yes,100000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",2,NA
+10/9/2025 10:05:55,Sanjeev ,37,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,7500000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+10/9/2025 10:08:29,Benny,22,Tirunelveli,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Semi - Furnished,Yes,2491609.6909786644,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 10:08:41,Sankar,37,Ranipet,Yes,NA,Rented,NA,2 BHK,Independent House,Fully Furnished,Yes,5000.0,"School, Railway Station",3,NA
+10/9/2025 10:15:45,Senthamizh selvan,31,Tiruvannamalai,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Fully Furnished,Yes,7000000.0,"Workplace, Hospital, Grocery/Market",4,NA
+10/9/2025 10:15:56,Rishi ,19,Salem,No,NA,Rented,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,25000.0,"School, College, Workplace, Hospital, Grocery/Market",4,NA
+10/9/2025 10:17:25,Aadhi ,19,Chennai,No,Study ,Owned,NA,3 BHK,Flat,Unfurnished,Yes,9987500.0,"School, College, Hospital, Railway Station",4,NA
+10/9/2025 10:18:39,Kishan,19,Chengalpattu,Yes,Large distance ,Owned,Housing Loan,4 BHK or more,Independent House,Semi - Furnished,No,100000.0,Hospital,5,Water
+10/9/2025 10:18:43,Thilagavathi,46,Tiruvannamalai,Yes,NA,Owned,Single Payment,3 BHK,Independent House,Fully Furnished,No,6000000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+10/9/2025 10:19:12,Hemanth Eashwar S,18,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Flat,Semi - Furnished,Yes,6000000.0,College,4,Cleanliness
+10/9/2025 10:20:37,Koushika,21,Coimbatore,No,Married,Rented,NA,1 BHK,Flat,Unfurnished,No,10000.0,Hospital,4,NA
+10/9/2025 10:21:13,Lavanyalashmi ,20,Chennai,No,Studies,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,100000.0,School,5,Trees..
+10/9/2025 10:22:21,Vijayalakshmi ,50,Chennai,No,No basic necessities is found ,Rented,Single Payment,2 BHK,Flat,Semi - Furnished,No,18000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Parking facilities 
+10/9/2025 10:24:07,Anu Priya ,25,Chennai,Yes,NA,Rented,NA,3 BHK,Independent House,Semi - Furnished,Yes,25000.0,"Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,Transport Facilities 
+10/9/2025 10:24:15,Madhanraj ,19,Chennai,No,Studies ,Rented,Single Payment,1 BHK,hostel ,Unfurnished,Yes,5000.0,College,5,NA
+10/9/2025 11:48:44,R.Madhesh Kumar,19,Coimbatore,No,Education ,Rented,Inherited from parents or relatives,1 BHK,Flat,Unfurnished,No,5000.0,"School, Grocery/Market",2,3bhk
+10/9/2025 11:57:08,Avanthika k,20,Cuddalore,No,I'm pursuing my bachelor's degree in chennai . ,Government Quarters,NA,2 BHK,Flat,Unfurnished,No,5000.0,"School, Workplace, Hospital",4,NA
+10/9/2025 12:14:39,Mathumithaa ,18,Coimbatore,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,No,2491609.6909786644,Hospital,5,NA
+10/9/2025 13:35:44,M.ramanan ,35,Cuddalore,Yes, yes,Owned,Single Payment,3 BHK,Independent House,Fully Furnished,Yes,5000.0,School,5,Yes
+10/9/2025 14:57:03,Anish S,18,Coimbatore,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,3500000.0,School,1,Library 
+10/9/2025 15:39:11,Eswar,18,Dharmapuri,No,Collage ,Rented,NA,2 BHK,Independent House,Unfurnished,No,7000.0,Hospital,3,ANa
+10/9/2025 16:29:00,Harish,19,Coimbatore,No,NA,Owned,NA,2 BHK,Independent House,Semi - Furnished,Yes,40000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station",2,Mountain 
+10/9/2025 17:50:54,Kishore Kumar ,19,Erode,No,For college,Rented,NA,2 BHK,Independent House,Semi - Furnished,Yes,8500.0,"School, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",2,NA
+10/9/2025 18:08:25,Nitiswaar S,19,Namakkal,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2500000.0,"School, College",5,NA
+10/9/2025 18:16:30,Sharukh Akthar,20,Chennai,No,Job for parents,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,6000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+10/9/2025 18:51:42,Sameeha A,20,Chennai,No,"Parents job,our education ",Rented,NA,3 BHK,Flat,Semi - Furnished,Yes,20000.0,"College, Hospital, Grocery/Market",5,NA
+10/10/2025 10:50:39,Rohith,18,Chennai,No,Collage,Rented,NA,1 BHK,Flat,Semi - Furnished,Yes,80000.0,College,2,Signal network
+10/12/2025 10:54:59,Karthika V ,20,Chengalpattu,No,My parents moved out from their native place long back,Owned,Housing Loan,2 BHK,Independent House,Semi - Furnished,Yes,3000000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Clean surroundings with dustbins placed at every street
+10/12/2025 10:55:09,Aarthi,40,Chennai,No,Work,Owned,Single Payment,2 BHK,Flat,Unfurnished,Yes,6000000.0,"School, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 10:58:29,zahhan faique ,18,Tirupathur,No,College ,Owned,Inherited from parents or relatives,3 BHK,Independent House,Semi - Furnished,No,2491609.6909786644,"School, Hospital, Grocery/Market, Railway Station",3,I would like to see colleges and more public aminities
+10/12/2025 10:59:57,Madhu,29,Chengalpattu,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Semi - Furnished,No,3000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+10/12/2025 11:00:57,Sarada,60,Chennai,No,Work,Government Quarters,Government/Company-provided housing,3 BHK,Independent House,Unfurnished,Yes,60000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:01:09,Priya,39,Chennai,No,Work,Owned,Housing Loan,3 BHK,Flat,Semi - Furnished,Yes,8000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:02:30,Janavi,20,Thanjavur,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,5000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,Theatre
+10/12/2025 11:03:54,Mukila,36,Tiruvallur,No,Education ,Rented,NA,2 BHK,Flat,Unfurnished,Yes,6000.0,"School, College, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:05:05,Prakash,43,Tiruvallur,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,3500000.0,"School, Hospital, Grocery/Market",5,NA
+10/12/2025 11:06:31,Ruban,33,Chennai,No,Work,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,25000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Mall
+10/12/2025 11:07:43,Suresh,55,Vellore,Yes,NA,Owned,Inherited from parents or relatives,2 BHK,Independent House,Unfurnished,Yes,2500000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,Mall
+10/12/2025 11:09:26,Vijayalakshmi ,38,Chennai,No,Work,Owned,Single Payment,3 BHK,Flat,Fully Furnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:10:34,Latha,37,Chennai,No,Work,Owned,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,5500000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:12:26,Ganesh,63,Coimbatore,No,Work,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,Yes,5000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:13:03,Sriram,50,Chennai,No,Work,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,25000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:13:11,Jayaraman ,79,Chennai,Yes,NA,Owned,Housing Loan,2 BHK,Independent House,Unfurnished,No,800000.0,"School, Hospital, Grocery/Market",3,NA
+10/12/2025 11:14:04,Ragupathy ,48,Tiruvannamalai,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,5000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:15:07,Vaiya,50,Chennai,No,Work,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,5500000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:17:14,Jothi,56,Chennai,No,Job,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:17:45,Kumar,60,Madurai,Yes,NA,Rented,NA,3 BHK,Independent House,Unfurnished,Yes,11000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:17:51,Karthik ,47,Chennai,No,Work,Owned,Housing Loan,3 BHK,Flat,Unfurnished,Yes,9800000.0,"School, College, Hospital, Grocery/Market",3,NA
+10/12/2025 11:18:48,Gopika,19,Tiruvallur,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,8000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",3,NA
+10/12/2025 11:20:00,Hemanthini,16,Tiruvallur,Yes,NA,Owned,Single Payment,4 BHK or more,Independent House,Unfurnished,Yes,12000000.0,"School, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",5,Theatre and mall
+10/12/2025 11:21:08,Anand,60,Madurai,Yes,NA,Rented,Housing Loan,2 BHK,Flat,Unfurnished,Yes,10000.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:21:10,Sadhana,16,Tiruvallur,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,No,9000000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:24:20,Gukesh,19,Chennai,No,Parent's work,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:25:23,Nandhitha,21,Tiruvannamalai,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,2500000.0,"Hospital, Grocery/Market",4,Supermarket 
+10/12/2025 11:27:47,Pushpasri,19,Tiruvallur,No,Education ,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,5500000.0,"Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:27:53,Saravanan,49,Chennai,No,Work,Owned,Single Payment,3 BHK,Flat,Semi - Furnished,Yes,4500000.0,"School, College, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:30:03,Meenakshi,41,Other,No,Work and education ,Rented,NA,1 BHK,Independent House,Unfurnished,Yes,6000.0,"School, College, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:30:57,Aadhi,45,Chengalpattu,No,Work,Rented,NA,2 BHK,Flat,Unfurnished,Yes,9000.0,"School, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,College
+10/12/2025 11:31:21,Subiksha,15,Other,No,Education ,Rented,NA,2 BHK,Independent House,Unfurnished,Yes,7500.0,"School, Workplace, Hospital, Grocery/Market, Railway Station, Airport, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:32:29,Deepa,20,Tiruvallur,Yes,NA,Owned,Single Payment,2 BHK,Independent House,Unfurnished,Yes,6500000.0,"Hospital, Grocery/Market, Railway Station",3,NA
+10/12/2025 11:33:41,Harsha Vardhini,27,Chengalpattu,No,Work,Rented,NA,2 BHK,Flat,Semi - Furnished,Yes,20000.0,"Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:34:49,Manikandan,32,Chennai,Yes,NA,Owned,Inherited from parents or relatives,4 BHK or more,Independent House,Unfurnished,Yes,13000000.0,"Workplace, Hospital, Grocery/Market, Railway Station, Public Amenities (parks, gyms, etc.)",5,NA
+10/12/2025 11:35:35,Hari,20,Vellore,No,College,Owned,Housing Loan,2 BHK,Flat,Unfurnished,Yes,4000000.0,"Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,School
+10/12/2025 11:36:19,Sunithi,32,Chennai,Yes,NA,Owned,Inherited from parents or relatives,3 BHK,Independent House,Unfurnished,Yes,7000000.0,"School, College, Workplace, Hospital, Grocery/Market, Public Amenities (parks, gyms, etc.)",4,NA
+10/12/2025 11:37:51,Lalitha,94,Dharmapuri,No,Stay away from son,Government Quarters,Government/Company-provided housing,2 BHK,Independent House,Unfurnished,Yes,2491609.6909786644,"Hospital, Grocery/Market",4,NA
